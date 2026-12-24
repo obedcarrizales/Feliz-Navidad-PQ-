@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un regalo para Rubas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Pantalla 1: Presentacion -->
+    <div id="screen-intro" class="screen active">
+        <div class="heart"></div>
+        <h1>Feliz navidad pequeña, se que no tengo mucho que dar pero queria hacerte algo 💕 </h1>
+        <button id="btn-continue">Continuar</button>
+    </div>
+    <!--Pantalla 2: El sobre-->
+    <div id="screen-envelope" class="screen">
+        <h2 class="envelope-hint">🌟 Toca el sobre para abrirlo 🌟</h2>
+        <div class="envelope" id="envelope">
+            <div class="flap"></div>
+            <div class="body"></div>
+            <div class="front"></div>
+        </div>
+    </div>
+
+    <!--Pantalla 3: Carta y Estrellas-->
+    <div id="screen-letter" class="screen">
+        <div id="stars-bg"></div>
+
+        <div class="letter-content">
+            <h2>Para ti mi ojitos lindos🌟</h2>
+            <p>
+                Se que quizas sentiras que va hacer una navidad como todas las demas pero fuera de todo ello te lo dihgo bien, en estos momentos no se cuento este significando yo en tu vida, pero me da gusto que pase otra navidad en la cual no es como el año pasado,
+                ya que fue un año en el cual no conectamos para nada, mas hoy me da gusto el mantener conversaciones largas contigo aun que sea en el rato que podemos hablar y me siento feliz de que estes sinceramente, no se si llegues a entender ese sentimiento mio ❤️‍🩹 pero es muy bonito y espacial para mi,
+                se que quizas no podemos pasarla juntos pero con que estes me es mas que suficiente, quizas algun dia podamos decirnos "feliz navidad" ala cara sin necesidad de la distancia y de quizas mensajes, simplemente toca esperar y ver que prepara la vida para los dos.
+                Algo que no se si te dije en este año, pero me encantas para mama realmente, se que han pasado sucesos en tu vida que te han hecho quizas el cuestionarte el si sabes cuidar pewro sabemos que no todo puede ser perfecto mas quisiera ser ese compaññero que este ahi apoyandote en todo momento y que no dudes en buscar, se que vendran años qwe no sabemos como pasaran
+                pero espero pasarlos junto a ti, creeme cuando te digo que eres una gran amiga, compañera, pareja y primeramente Dios en un futuro poderte decir que eres una gran mama ya que tienes mucho material para ello, sabes bien que me voy a estar preocupando por ti y aun que no pueda hacer mucho en las situaciones dificiles no dudes en pensar que este niño
+                quiere atravezar la pantalla con tal de estar contigo y darte un abrazo, decirte que todo estara bien y quedarme contigo todo el rato que tu quieras tenerme contigo, sabes que te amo, te quiero y me encantas sinceramente, sabes que nunca sere alguien que se cierre a expresar lo que siento por ti y por ello hago esta carta, pero el significado principal de todo esto es en el
+                no rendirnos quizas ahorita las festividades se sientan muy vascias pero llegara un dia en el cual todo sea distinto, feliz navidad hermosa 💖.
+
+                Tambien no olvidar que aun apesar del tiempo sabemos que pequeños miembros se nos han ido y nuevos han llegado mas no se olvidan aquellos y pues sin mentirte ni como decir claro que los he olviado cuando guarde un gran cariño por quererlos conocer y que supieran de mi realmente, se que a ti te dolio mas,
+                pero fue feo saber que no pude conocer a un algo tan valioso el cual pude decirle o referirme a el como mi hijo, pero me a dado gusto conmocer y saber de ellos tener fotos, videos y espero eso nunca siga faltando porfavor, saber y conocer de ellos aun que no pueda aun conocerlos en persona, pero creo que en el fondo nunca olvidar que fuiste una gran masdre para ellos y eso se notaba en cada foto y cada video 
+                en como ponian sus ojitos y como tambien a ti te cambia la voz por ellos, por eso nunca quedaran en el olvido para mi y quizas no de manera triste pero quiero mantenerlos presentes ❤️‍🩹.
+            </p>
+        </div>
+
+        <div class="big-star" data-src="Spike.jpeg" style="top: 15%; left: 8%;">⭐</div>
+        <div class="big-star" data-src="foto 2.jpeg" style="top: 48%; left: 5%;">⭐</div>
+        <div class="big-star" data-src="chocolate.jpeg" style="top: 80%; left: 10%;">⭐</div>
+        <div class="big-star" data-src="Skay.jpeg" style="top: 15%; left: 88%;">⭐</div>
+        <div class="big-star" data-src="mike.jpeg" style="top: 48%; left: 90%;">⭐</div>
+        <div class="big-star" data-src="foto 1.jpeg" style="top: 80%; left: 85%;">⭐</div>
+        <div id="photo-modal" class="modal">
+            <span class="close-btn">&times;</span>
+            <img id="modal-img" src="" alt="Recuerdo">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
